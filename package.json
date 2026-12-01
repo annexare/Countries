@@ -7,8 +7,8 @@
     ],
     "catalogs": {
       "default": {
-        "@biomejs/biome": "2.6.8",
-        "@types/bun": "1.4.4",
+        "@biomejs/biome": "2.6.9",
+        "@types/bun": "1.4.5",
         "typescript": "7.0.2"
       }
     }
@@ -27,7 +27,7 @@
   "devDependencies": {
     "@biomejs/biome": "catalog:default",
     "@types/bun": "catalog:default",
-    "lefthook": "2.2.2"
+    "lefthook": "2.2.4"
   },
   "trustedDependencies": [
     "@biomejs/biome",
