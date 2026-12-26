@@ -1,5 +1,6 @@
 import { expect, test } from 'bun:test'
 
+import { countries3to2 } from '../countries/src/data/countries.3to2.ts'
 import { countries } from '../countries/src/data/countries.ts'
 import { getCountryData, getCountryDataList } from '../countries/src/getCountryData.ts'
 
@@ -20,7 +21,7 @@ test('getCountryDataList()', () => {
   for (const countryData of countryDataList) {
     expect(typeof countryData).toBe('object')
     expect(countryData.iso2).toBeTruthy()
-    expect(countryData.iso3).toBeTruthy()
+    expect(countries3to2[countryData.iso3]).toBe(countryData.iso2)
     expect(countryData.name).toBeTruthy()
   }
 })

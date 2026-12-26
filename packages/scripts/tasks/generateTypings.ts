@@ -2,7 +2,7 @@ import fs from 'node:fs'
 import chalk from 'chalk'
 
 import { MINIMAL_DIR } from 'scripts/constants.ts'
-import { continents, countries, currencies, languages } from 'scripts/data.ts'
+import { continents, countries, countries3to2, currencies, languages } from 'scripts/data.ts'
 import { saveTextFile } from 'scripts/utils.ts'
 
 export const generateTypings = (): void => {
@@ -15,6 +15,7 @@ export const generateTypings = (): void => {
     current
       .replace(/import .* from '.*'\n/g, '')
       .replace('keyof typeof continents', `'${Object.keys(continents).join("' | '")}'`)
+      .replace('keyof typeof countries3to2', `'${Object.keys(countries3to2).join("' | '")}'`)
       .replace('keyof typeof countries', `'${Object.keys(countries).join("' | '")}'`)
       .replace('keyof typeof currencies', `'${Object.keys(currencies).join("' | '")}'`)
       .replace('keyof typeof languages', `'${Object.keys(languages).join("' | '")}'`) +
