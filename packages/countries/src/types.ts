@@ -1,10 +1,12 @@
 import type { continents } from './data/continents.ts'
+import type { countries3to2 } from './data/countries.3to2.ts'
 import type { countries } from './data/countries.ts'
 import type { currencies } from './data/currencies.ts'
 import type { languages } from './data/languages.ts'
 
 export type TContinentCode = keyof typeof continents
 export type TCountryCode = keyof typeof countries
+export type TCountryCode3 = keyof typeof countries3to2
 export type TCurrencyCode = keyof typeof currencies
 export type TLanguageCode = keyof typeof languages
 
@@ -110,7 +112,7 @@ export interface ICurrency {
 
 export interface ICountryData extends ICountry {
   iso2: TCountryCode
-  iso3: string
+  iso3: TCountryCode3
 }
 
 export interface ICurrencyData extends ICurrency {
