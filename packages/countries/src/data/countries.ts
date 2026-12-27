@@ -1039,7 +1039,7 @@ export const countries = {
   JM: {
     name: 'Jamaica',
     native: 'Jamaica',
-    phone: [1876],
+    phone: [1876, 1658],
     continent: 'NA',
     capital: 'Kingston',
     currency: ['JMD'],
