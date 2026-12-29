@@ -8,7 +8,7 @@
     "catalogs": {
       "default": {
         "@biomejs/biome": "2.6.8",
-        "@types/bun": "1.4.4",
+        "@types/bun": "1.5.0",
         "typescript": "7.0.2"
       }
     }
@@ -34,5 +34,5 @@
     "esbuild",
     "lefthook"
   ],
-  "packageManager": "bun@1.4.4"
+  "packageManager": "bun@1.5.0"
 }
