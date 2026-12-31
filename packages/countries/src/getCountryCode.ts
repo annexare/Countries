@@ -7,6 +7,7 @@ export const getCountryCode = (countryName: string): TCountryCode | false => {
   // Escape special RegExp characters
   const name = `${countryName}`
     .trim()
+    .normalize('NFC')
     .replace(/[|\\{}()[\]^$+*?.]/g, '\\$&')
     .replace(/-/g, '\\x2d')
 

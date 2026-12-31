@@ -34,3 +34,10 @@ test('getCountryCode() resolves ISO short names', () => {
   expect(getCountryCode('Česká republika')).toBe('CZ')
   expect(getCountryCode('Cape Verde')).toBe('CV')
 })
+
+test('getCountryCode() accepts canonically equivalent names and aliases', () => {
+  expect(getCountryCode('Türkiye'.normalize('NFD'))).toBe('TR')
+  expect(getCountryCode(' Україна '.normalize('NFD'))).toBe('UA')
+  expect(getCountryCode('ČESKÁ REPUBLIKA'.normalize('NFD'))).toBe('CZ')
+  expect(getCountryCode('Украіна')).toBe(false)
+})
